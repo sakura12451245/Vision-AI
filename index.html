@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI Assistant</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+</head>
+<body>
+<header>
+  <button id="menu">Чаты</button>
+  <b>AI Assistant</b>
+  <button id="settings">Пароль</button>
+</header>
+<aside id="side" hidden><button id="new">Новый чат</button><div id="list"></div></aside>
+<main id="log"></main>
+<footer>
+  <div id="quick"></div>
+  <div id="attach" hidden><img id="thumb" alt="Фото"><button id="remove">Убрать фото</button></div>
+  <div class="bar">
+    <label class="eyes">AI Eyes<input id="camera" type="file" accept="image/*" capture="environment"></label>
+    <label>Фото<input id="gallery" type="file" accept="image/*"></label>
+    <textarea id="input" rows="1" placeholder="Спроси что угодно"></textarea>
+    <button id="send">Отправить</button>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
